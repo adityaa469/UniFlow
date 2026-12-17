@@ -1,0 +1,152 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #213146;
+}
+
+/* Center login card */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Authentication card */
+.auth-card {
+    width: 100%;
+    max-width: 386px;
+    background-color: #ffffff;
+    border: 1px solid #e9ecf1;
+    border-radius: 12px;
+    padding: 34px 34px 31px;
+}
+
+/* Brand */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 29px;
+    color: #0f2842;
+}
+
+.brand-icon {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #0f2842;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Heading */
+.auth-card h1 {
+    font-size: 25px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    color: #0f2842;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #667587;
+    margin-bottom: 26px;
+    line-height: 1.4;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #213146;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 13px;
+    border: 1px solid #dfe4eb;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+    color: #213146;
+}
+
+.form-group input::placeholder {
+    color: #8f9ba7;
+}
+
+.form-group input:focus {
+    border-color: #245b90;
+}
+
+/* Login button */
+.auth-button {
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    background-color: #245b90;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+.auth-button:hover {
+    background-color: #1c3958;
+}
+
+/* Forgot password */
+.forgot-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #245b90;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Messages */
+.error-message,
+.success-message {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.error-message {
+    background-color: #fdeeee;
+    color: #ad4040;
+}
+
+.success-message {
+    background-color: #edf6f1;
+    color: #286a50;
+}

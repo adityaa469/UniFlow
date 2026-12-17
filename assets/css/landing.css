@@ -1,0 +1,253 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #213146;
+    background-color: #f4f6f9;
+}
+
+.container {
+    width: 89%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.navbar {
+    height: 80px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dfe4eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5.5%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-icon {
+    width: 19px;
+    height: 19px;
+    color: #0f2842;
+}
+
+.brand-name {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0f2842;
+}
+
+.university-name {
+    margin-left: 13px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #667587;
+}
+
+.login-button {
+    background-color: #0f2842;
+    color: #ffffff;
+
+    padding: 12px 19px;
+
+    font-size: 12px;
+    text-decoration: none;
+
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1c3958;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    background-color: #e9f0f8;
+    padding: 36px 0;
+}
+
+.hero h1 {
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #0f2842;
+}
+
+.hero p {
+    font-size: 13px;
+    color: #667587;
+}
+
+
+/* =========================
+   ANNOUNCEMENTS
+========================= */
+
+.announcements {
+    padding-top: 32px;
+    padding-bottom: 36px;
+}
+
+.important-section {
+    margin-bottom: 34px;
+}
+
+.important-section h2,
+.latest-section h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #0f2842;
+}
+
+
+/* =========================
+   ANNOUNCEMENT CARDS
+========================= */
+
+.announcement-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecf1;
+    border-radius: 10px;
+
+    padding: 19px 17px;
+
+    min-height: 164px;
+}
+
+.important-card {
+    min-height: 140px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.category {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 5px 7px;
+    border-radius: 6px;
+}
+
+.academic,
+.examinations {
+    background-color: #edf2f9;
+    color: #245b90;
+}
+
+.events {
+    background-color: #edf6f1;
+    color: #286a50;
+}
+
+.date {
+    font-size: 10px;
+    color: #667587;
+}
+
+.announcement-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 9px;
+    color: #213146;
+}
+
+.announcement-card p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #667587;
+}
+
+
+/* =========================
+   LATEST UPDATES
+========================= */
+
+.updates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    border-top: 1px solid #dfe4eb;
+    background-color: #f4f6f9;
+
+    padding: 21px 0;
+}
+
+.footer p {
+    font-size: 11px;
+    color: #667587;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: 70px;
+        padding: 0 5%;
+    }
+
+    .university-name {
+        display: none;
+    }
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .updates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .announcement-card {
+        min-height: auto;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+}
