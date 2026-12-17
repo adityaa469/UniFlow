@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/includes/auth.php";
 require_once __DIR__ . "/../config/db.php";
 
 $page_title = "System settings";
@@ -55,6 +55,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 }
 
 $conn->close();
+require_once __DIR__ . "/includes/header.php";
 ?>
 
 <div class="page-header">
@@ -159,8 +160,18 @@ $conn->close();
     </div>
 
     <div class="form-row">
-        <a class="btn" href="dashboard.php">Cancel</a>
+        <a class="btn" href="dashboard.php">Discard changes</a>
         <button type="submit" class="btn primary">Save changes</button>
+    </div>
+</div>
+
+<div class="info-banner">
+    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <div>
+        <div class="info-title">Settings apply university-wide</div>
+        <div class="info-text">
+            After saving, changes affect all portal roles and security policies across UniFlow.
+        </div>
     </div>
 </div>
 

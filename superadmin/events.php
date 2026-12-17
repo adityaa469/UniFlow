@@ -1,9 +1,8 @@
 <?php
-require_once __DIR__ . "/includes/header.php";
-require_once __DIR__ . "/../config/db.php";
-
 $page_title = "Events";
 $active = "events";
+require_once __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/../config/db.php";
 
 $events = $conn->query(
     "SELECT e.*,
@@ -74,10 +73,17 @@ $events = $conn->query(
             </tbody>
         </table>
     </div>
-    <p class="muted-note">
-        Events are created and published by teachers from the teacher portal.
-        Students register through the student portal.
-    </p>
+</div>
+
+<div class="info-banner">
+    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <div>
+        <div class="info-title">Published events appear in the university calendar</div>
+        <div class="info-text">
+            Events are created and published by teachers from the teacher portal.
+            Students register through the student portal.
+        </div>
+    </div>
 </div>
 
 <?php

@@ -1,9 +1,8 @@
 <?php
-require_once __DIR__ . "/includes/header.php";
-require_once __DIR__ . "/../config/db.php";
-
 $page_title = "People management";
 $active = "people";
+require_once __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/../config/db.php";
 
 $search = trim($_GET["q"] ?? "");
 $roleFilter = $_GET["role"] ?? "";
@@ -66,7 +65,7 @@ function qs($overrides = []) {
         </p>
     </div>
     <div class="actions">
-        <a class="btn primary" href="add_person.php">Add person</a>
+        <a class="btn primary" href="add_person.php">+ Add person</a>
     </div>
 </div>
 
@@ -152,10 +151,17 @@ function qs($overrides = []) {
         </table>
     </div>
 
-    <p class="muted-note">
-        Account changes are recorded in the system activity log. Removing a
-        person revokes their portal access; academic records are retained.
-    </p>
+</div>
+
+<div class="info-banner">
+    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <div>
+        <div class="info-title">Privileged account changes are recorded</div>
+        <div class="info-text">
+            Account changes are recorded in the system activity log. Removing a
+            person revokes their portal access; academic records are retained.
+        </div>
+    </div>
 </div>
 
 <?php

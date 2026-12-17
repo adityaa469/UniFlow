@@ -110,82 +110,128 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #f4f6f9;
+            font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background: #f5f7fa;
+            color: #213247;
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 20px;
+            -webkit-font-smoothing: antialiased;
         }
 
         .container {
             width: 100%;
-            max-width: 430px;
-            background: white;
-            padding: 35px;
+            max-width: 420px;
+            background: #ffffff;
+            padding: 34px;
+            border: 1px solid #dde5ed;
             border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(15,40,66,0.08);
+            box-shadow: 0 4px 20px rgba(16, 41, 67, 0.06);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .brand-icon {
+            width: 24px;
+            height: 24px;
+            color: #102943;
+            flex-shrink: 0;
+        }
+
+        .brand-name {
+            font-size: 19px;
+            font-weight: 700;
+            color: #102943;
+            line-height: 1.1;
+        }
+
+        .university {
+            display: block;
+            font-size: 9.5px;
+            letter-spacing: 1.1px;
+            color: #586a80;
+            margin-top: 2px;
         }
 
         h1 {
-            font-size: 25px;
-            margin-bottom: 10px;
-            color: #0f2842;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #213247;
+            letter-spacing: -0.2px;
         }
 
         .subtitle {
-            color: #667587;
-            margin-bottom: 25px;
+            font-size: 14px;
+            color: #586a80;
+            margin-bottom: 24px;
             line-height: 1.5;
         }
 
         label {
             display: block;
-            margin-bottom: 8px;
+            margin-bottom: 7px;
+            font-size: 13px;
             font-weight: 600;
-            color: #213146;
+            color: #213247;
         }
 
         input {
             width: 100%;
-            padding: 12px;
-            border: 1px solid #dfe4eb;
+            padding: 11px 13px;
+            border: 1px solid #dfe5ec;
             border-radius: 8px;
-            margin-bottom: 18px;
-            font-size: 15px;
+            margin-bottom: 16px;
+            font-size: 14px;
+            font-family: inherit;
+            color: #213247;
+            background: #ffffff;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
         }
 
         input:focus {
             outline: none;
-            border-color: #245b90;
+            border-color: #255b91;
+            box-shadow: 0 0 0 3px rgba(37, 91, 145, 0.12);
         }
 
         button {
             width: 100%;
-            padding: 13px;
+            padding: 12px 16px;
             border: none;
             border-radius: 8px;
-            background: #245b90;
-            color: white;
-            font-size: 16px;
+            background: #173657;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: inherit;
             cursor: pointer;
+            margin-top: 4px;
+            transition: background 0.15s ease;
         }
 
         button:hover {
-            background: #1c3958;
+            background: #102943;
         }
 
         .message {
-            padding: 12px;
-            border-radius: 6px;
-            margin-bottom: 20px;
-            font-size: 14px;
+            padding: 12px 14px;
+            border-radius: 8px;
+            margin-bottom: 18px;
+            font-size: 13.5px;
+            font-weight: 500;
         }
 
         .success {
-            background: #edf6f1;
-            color: #286a50;
+            background: #e9f4ee;
+            color: #27654e;
         }
 
         .error {
@@ -198,6 +244,18 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <body>
 
 <div class="container">
+
+    <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 9l10-5 10 5-10 5-10-5z"/>
+            <path d="M6 11v5c3.5 3 8.5 3 12 0v-5"/>
+            <path d="M22 9v7"/>
+        </svg>
+        <div>
+            <span class="brand-name">Uniflow</span>
+            <span class="university">KATHMANDU UNIVERSITY</span>
+        </div>
+    </div>
 
     <h1>Create Super Admin</h1>
 

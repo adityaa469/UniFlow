@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/includes/auth.php";
 require_once __DIR__ . "/../config/db.php";
 
 $page_title = "Add person";
@@ -72,6 +72,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $check->close();
     }
 }
+require_once __DIR__ . "/includes/header.php";
 ?>
 
 <div class="page-header">

@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/includes/auth.php";
 require_once __DIR__ . "/../config/db.php";
 
 $page_title = "Announcements";
@@ -75,6 +75,7 @@ while ($r = $announcements->fetch_assoc()) {
 $announcements->data_seek(0);
 
 $conn->close();
+require_once __DIR__ . "/includes/header.php";
 ?>
 
 <div class="page-header">
@@ -88,7 +89,7 @@ $conn->close();
     <div class="actions">
         <span class="badge draft">Drafts (<?= $drafts ?>)</span>
         <span class="badge published">Published (<?= $published ?>)</span>
-        <a class="btn primary" href="announcements.php?compose=1">New announcement</a>
+        <a class="btn primary" href="announcements.php?compose=1">+ New announcement</a>
     </div>
 </div>
 
@@ -186,7 +187,7 @@ $conn->close();
                                     <?= e(mb_strimwidth($a["message"], 0, 90, "…")) ?>
                                 </div>
                             </td>
-                            <td><span class="badge"><?= e($a["category"]) ?></span></td>
+                            <td><span class="badge category"><?= e($a["category"]) ?></span></td>
                             <td style="font-size:13px; color:var(--muted);"><?= e($a["audience"]) ?></td>
                             <td><span class="badge <?= e($a["status"]) ?>"><?= e(ucfirst($a["status"])) ?></span></td>
                             <td>
@@ -201,10 +202,17 @@ $conn->close();
             </tbody>
         </table>
     </div>
-    <p class="muted-note">
-        Published notices appear on the university announcements page. Changes
-        to published notices are recorded for administrators.
-    </p>
+</div>
+
+<div class="info-banner">
+    <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <div>
+        <div class="info-title">Publishing and archiving are recorded</div>
+        <div class="info-text">
+            Published notices appear on the university announcements page. Changes
+            to published notices are recorded for administrators.
+        </div>
+    </div>
 </div>
 
 <?php endif; ?>
