@@ -43,12 +43,6 @@ $password = "";
 $database = "uniflow_db";
 ```
 
-## Default super admin account
-
-| Field    | Value          |
-|----------|----------------|
-| Username | `superadmin`   |
-| Password | `UniFlow@123`  |
 
 To create the first super admin (only works when none exists):
 
